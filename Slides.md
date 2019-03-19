@@ -7,4 +7,4 @@
 
 ## 2018
 
-* ** Jupyter, Dask : Interactive and easy distributed processing on HPC with Pangeo ecosystem** (with some french). Guillaume Eynard-Bontemps. [JCAD 2018](https://jcad2018.sciencesconf.org/). [Powerpoint](https://drive.google.com/open?id=14tBZE7ydwsFrlROwbFuhbeaN_43-gVJt). [Video (in french)](https://webcast.in2p3.fr/video/jupyter-dask-traitement-distribue-simple-et-interactif-en-python-sur-hpc-avec-lecosysteme-pangeo).
+* **Jupyter, Dask : Interactive and easy distributed processing on HPC with Pangeo ecosystem** (with some french). Guillaume Eynard-Bontemps. [JCAD 2018](https://jcad2018.sciencesconf.org/). [Powerpoint](https://drive.google.com/open?id=14tBZE7ydwsFrlROwbFuhbeaN_43-gVJt). [Video (in french)](https://webcast.in2p3.fr/video/jupyter-dask-traitement-distribue-simple-et-interactif-en-python-sur-hpc-avec-lecosysteme-pangeo).
