@@ -1,7 +1,9 @@
 # Pangeo slides
 
+
 ## 2021
 * **Unlocking the Potential of Cloud Native Science**. Ryan Abernathey. IDIES 2021. [Speaker Deck](https://speakerdeck.com/rabernat/unlocking-the-potential-of-cloud-native-science-with-pangeo)
+* **Pangeo: Using Environmental Data on the Cloud With Open-Source Tools**. Paige Martin. AGU Fall Meeting 2021. [PPT slides via Google Slides](https://docs.google.com/presentation/d/1pYk3XKDaWVZb-CPuXyzZ4iFygAgpuMNE/edit?usp=sharing&ouid=107270143970563352972&rtpof=true&sd=true)
 
 ## 2019
 
